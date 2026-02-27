@@ -1,8 +1,21 @@
 # MicroHub
 
+<div align="center">
+  <img width="250" height="250" alt="Logo for Form Canvas" src="./public/microHub-logo.png" />
+</div>
+
 MicroHub is a production-grade micro-frontend dashboard architecture built to demonstrate scalable frontend system design using modern React tooling. The platform is structured as independently deployed applications composed into a unified experience through Module Federation.
 
 This project represents frontend engineering beyond feature-building. It focuses on architectural clarity, maintainability, performance, and long-term scalability.
+
+---
+
+## Live Demo
+
+Live Link:  
+https://micro-hub-seven.vercel.app
+
+![Design preview for Micro Hub](./public/micro-hub-homepage-image.webp)
 
 ---
 
@@ -193,13 +206,6 @@ It showcases:
 - Enterprise-ready frontend design
 
 This is not a simple dashboard. It is a platform architecture example designed to reflect real-world engineering practices used in large-scale applications.
-
----
-
-## Live Demo
-
-Live Link:  
-https://micro-hub-seven.vercel.app
 
 ---
 
