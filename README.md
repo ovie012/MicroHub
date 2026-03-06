@@ -1,7 +1,7 @@
 # MicroHub
 
 <div align="center">
-  <img width="250" height="250" alt="Logo for Form Canvas" src="./public/microHub-logo.png" />
+  <img width="250" height="250" alt="Logo for Micro Hub" src="./public/microHub-logo.png" />
 </div>
 
 MicroHub is a production-grade micro-frontend dashboard architecture built to demonstrate scalable frontend system design using modern React tooling. The platform is structured as independently deployed applications composed into a unified experience through Module Federation.
